@@ -1155,33 +1155,33 @@
   },
   {
     "id": "ctfl-e02-q35",
-    "enunciado": "¿Cuál de los siguientes es un criterio de entrada para comenzar un nivel de prueba?",
+    "enunciado": "Antes de iniciar la ejecución de un nivel de prueba, ¿cuál de las siguientes condiciones es un ejemplo típico de criterio de entrada de ese mismo nivel?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.3, p. 61; FL-5.1.3 (K2).",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.3, p. 61; FL-5.1.3 (K2). Contrastado con CTFL v4.0.1, §5.1.3, p. 49.",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Todos los defectos han sido corregidos",
+        "texto": "Que se hayan corregido todos los defectos encontrados durante la ejecución de ese nivel",
         "correcta": false,
-        "explicacion": "No. No es un criterio de entrada típico universal; los criterios concretos se definen para el nivel y pueden referirse a calidad inicial."
+        "explicacion": "No. Los defectos hallados durante ese mismo nivel se evalúan después de empezar a ejecutarlo; los criterios de entrada pueden exigir un nivel de calidad inicial."
       },
       {
         "texto": "El entorno de prueba está listo y disponible",
         "correcta": true,
-        "explicacion": "Correcto. Disponer de un entorno de prueba disponible, de datos y de las pruebas preparadas son criterios de entrada típicos para comenzar un nivel."
+        "explicacion": "Correcto. La disponibilidad del entorno es un ejemplo típico de criterio de entrada; los criterios concretos dependen del objetivo y del nivel."
       },
       {
-        "texto": "El 100% de las pruebas han pasado",
+        "texto": "Que hayan pasado todos los casos planificados para ese nivel",
         "correcta": false,
-        "explicacion": "No. El resultado de todas las pruebas del propio nivel es normalmente una condición de salida, no de comienzo."
+        "explicacion": "No. El resultado de los casos planificados de ese mismo nivel puede ser un criterio de salida, no un prerrequisito para ejecutarlos."
       },
       {
-        "texto": "El informe de compleción ha sido entregado",
+        "texto": "Que se haya entregado el informe final de compleción de ese mismo nivel",
         "correcta": false,
-        "explicacion": "No. El informe de compleción se entrega al FINALIZAR el nivel, no para empezarlo."
+        "explicacion": "No. Ese informe se prepara al completar la actividad, no antes de iniciar la ejecución de ese mismo nivel."
       }
     ],
     "objetivo": "FL-5.1.3"
