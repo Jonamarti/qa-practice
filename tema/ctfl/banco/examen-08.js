@@ -987,12 +987,12 @@
   },
   {
     "id": "ctfl-e08-q30",
-    "enunciado": "¿Cuál de las siguientes es una métrica de calidad de producto?",
+    "enunciado": "De acuerdo con las categorías de métricas del apartado 5.3.1 del syllabus, ¿qué indicador se clasifica como métrica de calidad de producto?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.3.1, p. 68; FL-5.3.1 (K1).",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.3.1, p. 68; FL-5.3.1 (K1). Contrastado con CTFL v4.0.1, §5.3.1, p. 54.",
     "origen": "autorada",
     "varianteDe": "cual-de-las-siguientes-es-una-metrica-de-calidad-de-producto",
     "opciones": [
@@ -1004,17 +1004,17 @@
       {
         "texto": "Número de defectos encontrados",
         "correcta": false,
-        "explicacion": "No. Contar defectos es una métrica de defectos/proceso."
+        "explicacion": "No. El número de defectos se clasifica como métrica de defectos."
       },
       {
-        "texto": "Tiempo medio entre fallos (MTBF)",
+        "texto": "Disponibilidad del sistema",
         "correcta": true,
-        "explicacion": "Correcto. El MTBF es una métrica de fiabilidad del producto; mide la calidad del sistema en funcionamiento."
+        "explicacion": "Correcto. La disponibilidad del sistema es un ejemplo explícito de métrica de calidad de producto."
       },
       {
         "texto": "Horas invertidas en pruebas",
         "correcta": false,
-        "explicacion": "No. Las horas son una métrica de esfuerzo, no de calidad del producto."
+        "explicacion": "No. Las horas invertidas en pruebas miden el esfuerzo y se clasifican como avance del proyecto."
       }
     ],
     "objetivo": "FL-5.3.1"
