@@ -1122,33 +1122,33 @@
   },
   {
     "id": "ctfl-e09-q34",
-    "enunciado": "¿Qué deben incluir los criterios de entrada para comenzar un nivel de prueba?",
+    "enunciado": "Un equipo define los criterios para iniciar la ejecución de un nivel de prueba. Según el apartado 5.1.3 del syllabus, ¿qué pareja recoge ejemplos típicos de criterios de entrada, sin que deban exigirse de forma idéntica en todos los contextos?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.3, p. 61; FL-5.1.3 (K2).",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.3, p. 61; FL-5.1.3 (K2). Contrastado con CTFL v4.0.1, §5.1.3, p. 49.",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Que todos los defectos estén corregidos",
+        "texto": "Que se hayan corregido todos los defectos hallados durante ese nivel y se haya archivado su informe final",
         "correcta": false,
-        "explicacion": "No. No es un criterio de entrada típico universal. Los criterios concretos se definen para cada nivel de prueba."
+        "explicacion": "No. Se trata de resultados posteriores de ese nivel, no de precondiciones típicas para iniciarlo."
       },
       {
         "texto": "Que la base de prueba esté disponible y el entorno esté listo",
         "correcta": true,
-        "explicacion": "Correcto. Para comenzar suele exigirse que la base de prueba, el entorno, los datos y las pruebas ya estén listos y disponibles."
+        "explicacion": "Correcto. La disponibilidad de la base de prueba y de los recursos, como el entorno, son ejemplos típicos. Los criterios se adaptan al objetivo de cada nivel."
       },
       {
-        "texto": "Que se haya entregado el informe de compleción",
+        "texto": "Que se haya entregado el informe final de ese nivel y documentado sus lecciones aprendidas",
         "correcta": false,
-        "explicacion": "No. Eso ocurre al finalizar el nivel, no para comenzarlo."
+        "explicacion": "No. Son resultados de la compleción de ese nivel, no prerrequisitos para comenzar su ejecución."
       },
       {
-        "texto": "Que el 100% de las pruebas hayan pasado",
+        "texto": "Que hayan pasado todos los casos planificados para ese nivel y se haya alcanzado su cobertura objetivo",
         "correcta": false,
-        "explicacion": "No. Eso es un criterio de salida, no para comenzar."
+        "explicacion": "No. Son ejemplos de posibles condiciones de salida relativas al resultado de la actividad."
       }
     ],
     "objetivo": "FL-5.1.3"
