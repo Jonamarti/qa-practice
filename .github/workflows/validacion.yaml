@@ -2,7 +2,7 @@ name: Validación de datos
 
 on:
   push:
-    branches: [main]
+    branches: [main, dot/ctfl-publicacion]
   pull_request:
     branches: [main]
 
@@ -12,6 +12,8 @@ jobs:
     steps:
       - name: Checkout del repositorio
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Configurar Node.js
         uses: actions/setup-node@v4
@@ -19,10 +21,12 @@ jobs:
           node-version: '20'
 
       - name: Instalar dependencias
-        run: npm ci
+        run: |
+          git config --global url.https://github.com/.insteadOf ssh://git@github.com/
+          npm ci
 
       - name: Instalar navegador Playwright (Chromium)
-        run: npx playwright install chromium        
+        run: npx playwright install chromium
 
       - name: Comprobar textos generados
         run: npm run generar-txt && npm run validar-txt
@@ -32,3 +36,6 @@ jobs:
 
       - name: Construir y probar el tema
         run: npm run construir && npm run humo
+
+      - name: Comprobar avance e historial al actualizar
+        run: node scripts/verificar-migracion.js

@@ -27,7 +27,9 @@ jobs:
           node-version: '20'
 
       - name: Instalar dependencias
-        run: npm ci
+        run: |
+          git config --global url.https://github.com/.insteadOf ssh://git@github.com/
+          npm ci
 
       - name: Configurar Pages
         uses: actions/configure-pages@v5
