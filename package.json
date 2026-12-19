@@ -17,7 +17,7 @@
   },
   "license": "MIT",
   "dependencies": {
-    "quiz-engine": "git+https://github.com/Jonamarti/quizEngine.git#6f9ea185705b7c61195de96637a2112b2ddf0c95"
+    "quiz-engine": "git+https://github.com/Jonamarti/quizEngine.git#554a80f35677fb62c8d0a6fe83cb265c2033a476"
   },
   "devDependencies": {
     "playwright": "^1.49.0"

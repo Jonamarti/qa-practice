@@ -7,6 +7,7 @@
   "subtitulo": "Práctica libre y simulacros equilibrados con explicación por respuesta",
   "aviso": "Material independiente y de práctica, no oficial. Este sitio no está afiliado, respaldado ni acreditado por ISTQB® (International Software Testing Qualifications Board), titular de los derechos de la marca registrada ISTQB® y del programa de estudio del examen Certified Tester Foundation Level (CTFL). El contenido se basa en el programa de estudio público CTFL v4.0 y no se redistribuyen aquí materiales oficiales de ISTQB.",
   "prefijoAlmacen": "ctfl_v4_",
+  "repasoPorRevision": true,
   "aprobado": 0.65,
   "duraciones": [
     {
