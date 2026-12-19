@@ -1157,34 +1157,34 @@
   },
   {
     "id": "ctfl-e04-q35",
-    "enunciado": "¿Cuál de los siguientes es un riesgo de PRODUCTO?",
+    "enunciado": "La migración de un catálogo podría dejar precios erróneos en el producto. Además, el proveedor podría entregar los datos de prueba después de la fecha acordada. ¿Cómo se clasifican ambos riesgos?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.2.2, pp. 65–66; FL-5.2.2 (K2).",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.2.2, pp. 65–66; FL-5.2.2 (K2). Contrastado con CTFL v4.0.1, §5.2.2, p. 52.",
     "origen": "autorada",
     "varianteDe": "cual-de-los-siguientes-es-un-riesgo-de-producto",
     "opciones": [
       {
-        "texto": "Falta de financiación para las pruebas",
+        "texto": "Ambos son de proyecto porque los dos aparecen durante la migración.",
         "correcta": false,
-        "explicacion": "No. Es un riesgo de proyecto."
+        "explicacion": "No. La clasificación depende de qué se vea amenazado, no de cuándo surge: los precios erróneos afectan al producto."
       },
       {
-        "texto": "El equipo de prueba pierde a un miembro",
+        "texto": "Ambos son de producto porque los retrasos pueden acabar afectando a su calidad.",
         "correcta": false,
-        "explicacion": "No. Es un riesgo de proyecto (recursos)."
+        "explicacion": "No. Que un retraso pueda tener consecuencias posteriores no cambia que la entrega tardía de datos amenaza directamente el calendario del proyecto."
       },
       {
-        "texto": "Los implicados tienen expectativas imprecisas",
+        "texto": "Los precios erróneos son un riesgo de proyecto; la entrega tardía es un riesgo de producto.",
         "correcta": false,
-        "explicacion": "No. Es un riesgo de proyecto."
+        "explicacion": "No. Está invertido: un dato erróneo utilizado por el producto afecta a su corrección; la entrega tardía de datos de prueba afecta a la planificación."
       },
       {
-        "texto": "El sistema no cumple los requisitos de rendimiento",
+        "texto": "Los precios erróneos son un riesgo de producto; la entrega tardía es un riesgo de proyecto.",
         "correcta": true,
-        "explicacion": "Correcto. Incumplir un requisito de rendimiento amenaza la calidad del propio sistema: es un riesgo de producto."
+        "explicacion": "Correcto. El primer riesgo afecta a la corrección del catálogo que usa el cliente. El segundo afecta al calendario y a la ejecución del proyecto."
       }
     ],
     "objetivo": "FL-5.2.2"

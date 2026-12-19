@@ -950,34 +950,34 @@
   },
   {
     "id": "ctfl-e07-q29",
-    "enunciado": "¿Cuál de las siguientes es una amenaza al PRODUCTO (riesgo de producto)?",
+    "enunciado": "Una aplicación de reservas se prepara para una nueva versión. ¿Qué situación futura representa un riesgo de producto y no de proyecto?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.2.2, pp. 65–66; FL-5.2.2 (K2).",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.2.2, pp. 65–66; FL-5.2.2 (K2). Contrastado con CTFL v4.0.1, §5.2.2, p. 52.",
     "origen": "autorada",
     "varianteDe": "cual-de-las-siguientes-es-una-amenaza-al-producto-riesgo-de-",
     "opciones": [
       {
-        "texto": "Falta de experiencia del equipo en la tecnología utilizada",
+        "texto": "El equipo de pruebas podría perder acceso al entorno antes de finalizar la validación.",
         "correcta": false,
-        "explicacion": "No. Es un riesgo de proyecto (recursos y competencia)."
+        "explicacion": "No. Perder el entorno necesario amenaza la ejecución de las pruebas, es decir, al proyecto."
       },
       {
-        "texto": "El sistema no cumple los requisitos de accesibilidad",
+        "texto": "Una reserva confirmada podría perderse si el servicio se reinicia.",
         "correcta": true,
-        "explicacion": "Correcto. Incumplir requisitos de accesibilidad amenaza la calidad del propio sistema: es un riesgo de producto."
+        "explicacion": "Correcto. La pérdida de una reserva afecta directamente a la fiabilidad e integridad de la aplicación que usa el cliente."
       },
       {
-        "texto": "El cronograma del proyecto se retrasa",
+        "texto": "La persona que debe autorizar las pruebas podría no estar disponible en las fechas previstas.",
         "correcta": false,
-        "explicacion": "No. Es un riesgo de proyecto (plazos)."
+        "explicacion": "No. Es una amenaza al calendario y a la disponibilidad de personas del proyecto."
       },
       {
-        "texto": "El presupuesto de las herramientas de prueba es insuficiente",
+        "texto": "El proveedor podría retrasar la entrega del equipo necesario para probar.",
         "correcta": false,
-        "explicacion": "No. Es un riesgo de proyecto (recursos)."
+        "explicacion": "No. El retraso en los recursos de prueba amenaza la ejecución del proyecto."
       }
     ],
     "objetivo": "FL-5.2.2"

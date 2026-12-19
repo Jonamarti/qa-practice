@@ -923,13 +923,13 @@
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.2.4, pp. 66–67; FL-5.2.4 (K2).",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.2.4, pp. 66–67; FL-5.2.4 (K2). Contrastado con CTFL v4.0.1, §5.2.4, p. 53.",
     "origen": "autorada",
     "opciones": [
       {
         "texto": "Aceptar el riesgo sin tomar acciones",
         "correcta": false,
-        "explicacion": "No. Aceptar sin acciones es otra respuesta al riesgo (aceptación), distinta de mitigar."
+        "explicacion": "No. Aceptar es asumir de forma deliberada un riesgo; se puede seguir monitorizando aunque no se apliquen medidas para reducirlo."
       },
       {
         "texto": "Transferir el riesgo a un tercero",
@@ -939,7 +939,7 @@
       {
         "texto": "Implementar acciones para reducir la probabilidad o el impacto del riesgo",
         "correcta": true,
-        "explicacion": "Correcto. Mitigar consiste en aplicar medidas de prueba y de control que reduzcan la probabilidad o el impacto del riesgo."
+        "explicacion": "Correcto. Mitigar busca reducir la probabilidad o el impacto. Por ejemplo, probar para descubrir un defecto y corregirlo puede reducir la probabilidad de que cause un fallo en producción."
       },
       {
         "texto": "Ignorar el riesgo por completo",

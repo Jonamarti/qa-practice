@@ -954,33 +954,33 @@
   },
   {
     "id": "ctfl-e08-q29",
-    "enunciado": "¿Qué respuesta al riesgo implica tomar medidas para reducir la probabilidad o el impacto del riesgo?",
+    "enunciado": "Tras aplicar una medida para reducir los fallos al restaurar copias de seguridad, ¿qué actividad sería un ejemplo de monitorización de ese riesgo de producto?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.2.4, pp. 66–67; FL-5.2.4 (K2).",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.2.4, pp. 66–67; FL-5.2.4 (K2). Contrastado con CTFL v4.0.1, §5.2.4, p. 53.",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Aceptar el riesgo",
+        "texto": "Aceptar formalmente el riesgo que queda sin cambiar el plan de pruebas.",
         "correcta": false,
-        "explicacion": "No. Aceptar implica asumir el riesgo sin tomar medidas adicionales."
+        "explicacion": "No. Aceptar el riesgo es una decisión sobre cómo responder; no comprueba si el riesgo evoluciona o si la medida funciona."
       },
       {
-        "texto": "Transferir el riesgo",
+        "texto": "Trasladar por contrato a otra organización parte del impacto económico del fallo.",
         "correcta": false,
-        "explicacion": "No. Transferir el riesgo a un tercero es otra respuesta; no equivale a mitigar su nivel mediante acciones de reducción."
+        "explicacion": "No. Es una transferencia de parte del impacto, no un seguimiento del riesgo."
       },
       {
-        "texto": "Mitigar el riesgo",
+        "texto": "Revisar cada semana los resultados de restauración y comprobar si la medida redujo el riesgo.",
         "correcta": true,
-        "explicacion": "Correcto. Mitigar consiste en implementar acciones (como pruebas adicionales) que reduzcan la probabilidad o el impacto del riesgo."
+        "explicacion": "Correcto. Observar los resultados y reevaluar el riesgo permite comprobar si la medida está funcionando y detectar cambios."
       },
       {
-        "texto": "Evitar el riesgo",
+        "texto": "Implementar una segunda copia para reducir la probabilidad de perder todos los datos.",
         "correcta": false,
-        "explicacion": "No. Evitar implica eliminar la causa del riesgo, no solo reducirlo."
+        "explicacion": "No. Es una nueva medida de mitigación. Monitorizar consiste en hacer seguimiento, no en añadir esa copia."
       }
     ],
     "objetivo": "FL-5.2.4"
