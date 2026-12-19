@@ -796,17 +796,17 @@
       {
         "texto": "asignar, cerrar",
         "correcta": false,
-        "explicacion": "Incorrecto. La secuencia practica 2 transiciones válidas distintas y añade 0 no cubiertas antes."
+        "explicacion": "No. Volver a asignar y cerrar recorre las mismas dos transiciones ya cubiertas."
       },
       {
         "texto": "cerrar",
         "correcta": true,
-        "explicacion": "Correcto. La secuencia practica 1 transiciones válidas distintas y añade 1 no cubiertas antes."
+        "explicacion": "Correcto. El nuevo caso empieza en Abierta: cerrar lleva directamente a Cerrada y añade una transición válida no cubierta."
       },
       {
         "texto": "asignar",
         "correcta": false,
-        "explicacion": "Incorrecto. La secuencia practica 1 transiciones válidas distintas y añade 0 no cubiertas antes."
+        "explicacion": "No. Asignar desde Abierta vuelve a recorrer una transición del caso anterior."
       },
       {
         "texto": "cerrar, asignar",

@@ -696,16 +696,42 @@
         "Cancelada"
       ]
     ],
-    "mode": "best",
+    "mode": "allTransitions",
     "choices": [
-      "pausar, cancelar",
-      "pausar, reanudar, pausar",
-      "cancelar",
-      "pausar, reanudar, cancelar"
+      "4/4 válidas; 4/9 en total",
+      "4/4 válidas; 7/9 en total",
+      "3/4 válidas; 6/9 en total",
+      "4/4 válidas; 6/9 en total"
     ],
     "id": "ctfl-e06-q24",
-    "stem": "Cuenta de streaming. Estados: Activa, Pausada, Cancelada. Estado inicial: Activa; cada caso nuevo comienza en él. Transiciones válidas (origen — evento → destino): Activa — pausar → Pausada; Pausada — reanudar → Activa; Activa — cancelar → Cancelada; Pausada — cancelar → Cancelada. No existen otras transiciones válidas. ¿Qué secuencia de eventos válida logra la mayor cobertura de transiciones válidas únicas?",
-    "kind": "state"
+    "stem": "Cuenta de streaming. Estados: Activa, Pausada y Cancelada; eventos: pausar, reanudar y cancelar. Cada caso empieza en Activa. Transiciones válidas: Activa — pausar → Pausada; Pausada — reanudar → Activa; Activa — cancelar → Cancelada; Pausada — cancelar → Cancelada. Las demás combinaciones de estado y evento son inválidas. Se ejecutan cinco casos independientes: A) pausar, reanudar, cancelar; B) pausar, cancelar; C) intentar reanudar; D) cancelar, intentar pausar; E) repetir C. En C, D y E se observa el rechazo esperado y termina el caso. ¿Qué cobertura de transiciones válidas y de todas las transiciones alcanza el conjunto, respectivamente?",
+    "kind": "state",
+    "alphabet": [
+      "pausar",
+      "reanudar",
+      "cancelar"
+    ],
+    "runs": [
+      [
+        "pausar",
+        "reanudar",
+        "cancelar"
+      ],
+      [
+        "pausar",
+        "cancelar"
+      ],
+      [
+        "reanudar"
+      ],
+      [
+        "cancelar",
+        "pausar"
+      ],
+      [
+        "reanudar"
+      ]
+    ]
   },
   {
     "e": 7,

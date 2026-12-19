@@ -782,34 +782,34 @@
   },
   {
     "id": "ctfl-e06-q24",
-    "enunciado": "Cuenta de streaming. Estados: Activa, Pausada, Cancelada. Estado inicial: Activa; cada caso nuevo comienza en él. Transiciones válidas (origen — evento → destino): Activa — pausar → Pausada; Pausada — reanudar → Activa; Activa — cancelar → Cancelada; Pausada — cancelar → Cancelada. No existen otras transiciones válidas. ¿Qué secuencia de eventos válida logra la mayor cobertura de transiciones válidas únicas?",
+    "enunciado": "Cuenta de streaming. Estados: Activa, Pausada y Cancelada; eventos: pausar, reanudar y cancelar. Cada caso empieza en Activa. Transiciones válidas: Activa — pausar → Pausada; Pausada — reanudar → Activa; Activa — cancelar → Cancelada; Pausada — cancelar → Cancelada. Las demás combinaciones de estado y evento son inválidas. Se ejecutan cinco casos independientes: A) pausar, reanudar, cancelar; B) pausar, cancelar; C) intentar reanudar; D) cancelar, intentar pausar; E) repetir C. En C, D y E se observa el rechazo esperado y termina el caso. ¿Qué cobertura de transiciones válidas y de todas las transiciones alcanza el conjunto, respectivamente?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.4, pp. 49–50; FL-4.2.4 (K3).",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.4, pp. 49–50; FL-4.2.4 (K3). Contrastado con CTFL v4.0.1, §4.2.4, pp. 41–42.",
     "origen": "autorada",
-    "nota": "Contar transiciones válidas únicas, no eventos repetidos. Total en el modelo: 4.",
+    "nota": "La cobertura de todas las transiciones incluye los intentos inválidos únicos además de las válidas.",
     "opciones": [
       {
-        "texto": "pausar, cancelar",
+        "texto": "4/4 válidas; 4/9 en total",
         "correcta": false,
-        "explicacion": "Incorrecto. La secuencia practica 2 de 4 transiciones válidas distintas. La mayor cobertura disponible es 3/4."
+        "explicacion": "No. Sí se cubren las cuatro válidas, pero también se intentan dos combinaciones inválidas distintas que cuentan para la segunda cobertura."
       },
       {
-        "texto": "pausar, reanudar, pausar",
+        "texto": "4/4 válidas; 7/9 en total",
         "correcta": false,
-        "explicacion": "Incorrecto. La secuencia practica 2 de 4 transiciones válidas distintas. La mayor cobertura disponible es 3/4."
+        "explicacion": "No. Repetir reanudar desde Activa en E no cubre una combinación adicional: ya se intentó en C."
       },
       {
-        "texto": "cancelar",
+        "texto": "3/4 válidas; 6/9 en total",
         "correcta": false,
-        "explicacion": "Incorrecto. La secuencia practica 1 de 4 transiciones válidas distintas. La mayor cobertura disponible es 3/4."
+        "explicacion": "No. Cancelar desde Pausada en B cubre una transición válida distinta de cancelar desde Activa en A y D; con ambas quedan cubiertas las cuatro válidas."
       },
       {
-        "texto": "pausar, reanudar, cancelar",
+        "texto": "4/4 válidas; 6/9 en total",
         "correcta": true,
-        "explicacion": "Correcto. La secuencia practica 3 de 4 transiciones válidas distintas. La mayor cobertura disponible es 3/4."
+        "explicacion": "Correcto. Se recorren las cuatro transiciones válidas y se intentan dos inválidas distintas: reanudar desde Activa y pausar desde Cancelada. El total de la tabla son nueve combinaciones (tres estados por tres eventos)."
       }
     ],
     "objetivo": "FL-4.2.4"

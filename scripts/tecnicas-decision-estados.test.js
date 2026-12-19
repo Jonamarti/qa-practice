@@ -46,7 +46,40 @@ function recorrer(f,eventos) {
   }
   return {actual,visitados,practicadas};
 }
+function contarTodaLaTabla(f) {
+  const tabla = new Map(), validas = new Set(), invalidas = new Set();
+  const clave = (estado, evento) => JSON.stringify([estado,evento]);
+  const estados = new Set(f.states), alfabeto = new Set(f.alphabet);
+  assert.equal(estados.size,f.states.length);
+  assert.equal(alfabeto.size,f.alphabet.length);
+  assert.ok(estados.has(f.initial));
+  for (const [origen,evento,destino] of f.edges) {
+    const k=clave(origen,evento);
+    assert.ok(estados.has(origen)&&estados.has(destino)&&alfabeto.has(evento));
+    assert.ok(!tabla.has(k),'Modelo no determinista');
+    tabla.set(k,destino);
+  }
+  for (const caso of f.runs) {
+    let estado=f.initial;
+    for (const [i,evento] of caso.entries()) {
+      assert.ok(alfabeto.has(evento),'Evento fuera de la tabla');
+      const k=clave(estado,evento);
+      if (!tabla.has(k)) {
+        assert.equal(i,caso.length-1,'No continuar después del rechazo');
+        invalidas.add(k);
+        break;
+      }
+      validas.add(k);
+      estado=tabla.get(k);
+    }
+  }
+  return {validas:validas.size, invalidas:invalidas.size, totalValidas:tabla.size, total:estados.size*alfabeto.size};
+}
 function estados(f,opciones) {
+  if (f.mode==='allTransitions') {
+    const r=contarTodaLaTabla(f);
+    return c=>c===r.validas+'/'+r.totalValidas+' válidas; '+(r.validas+r.invalidas)+'/'+r.total+' en total';
+  }
   const base=recorrer(f,f.events||[]);
   assert.ok(base,'Caso inicial no válido');
   const n=f.edges.length;
@@ -82,6 +115,12 @@ test('Los eventos repetidos en una misma transición no inflan cobertura',()=>{
   assert.equal(r.practicadas.size,2);
   assert.equal(r.visitados.size,2);
   assert.equal(recorrer(f,['fin','tick']),null);
+});
+test('Los intentos inválidos se cuentan por estado y evento; cada caso reinicia',()=>{
+  const f={initial:'S',states:['S','T'],alphabet:['ir','salir'],edges:[['S','ir','T']],
+    runs:[['ir','salir'],['ir','salir'],['salir']]};
+  assert.deepEqual(contarTodaLaTabla(f),{validas:1,invalidas:2,totalValidas:1,total:4});
+  assert.throws(()=>contarTodaLaTabla({...f,runs:[['salir','ir']]}),/después del rechazo/);
 });
 const cajaBlanca = [["ctfl-e01-q24","FL-4.3.2"],["ctfl-e02-q24","FL-4.3.2"],["ctfl-e03-q19","FL-4.1.1"],["ctfl-e03-q24","FL-4.3.2"],["ctfl-e04-q25","FL-4.3.2"],["ctfl-e04-q26","FL-4.3.1"],["ctfl-e05-q25","FL-4.3.1"],["ctfl-e05-q26","FL-4.3.2"],["ctfl-e06-q25","FL-4.3.1"],["ctfl-e06-q26","FL-4.3.2"],["ctfl-e07-q25","FL-4.3.2"],["ctfl-e08-q25","FL-4.3.1"],["ctfl-e09-q25","FL-4.3.2"],["ctfl-e10-q19","FL-4.1.1"],["ctfl-e10-q25","FL-4.3.2"],["ctfl-e10-q28","FL-4.3.1"]];
 for(const [id,lo] of cajaBlanca) test(id+' — trazabilidad y nivel cognitivo de caja blanca',()=>{
