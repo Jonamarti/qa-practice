@@ -1194,33 +1194,33 @@
   },
   {
     "id": "ctfl-e10-q36",
-    "enunciado": "¿Cuál de los siguientes es un ejemplo de criterio de SALIDA de una prueba?",
+    "enunciado": "¿Cuál de las siguientes condiciones es un ejemplo de criterio de salida para la ejecución de un nivel de prueba?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K2"
     },
-    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.3, p. 61; FL-5.1.3 (K2).",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.1.3, p. 61; FL-5.1.3 (K2). Contrastado con CTFL v4.0.1, §5.1.3, p. 49.",
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Que la base de prueba esté disponible",
+        "texto": "Que la base de prueba esté disponible para iniciar la ejecución",
         "correcta": false,
-        "explicacion": "No. Eso es un criterio de entrada."
+        "explicacion": "No. En este contexto es una precondición para empezar: un criterio de entrada."
       },
       {
         "texto": "Que se alcance el nivel de cobertura definido",
         "correcta": true,
-        "explicacion": "Correcto. Alcanzar el nivel de cobertura, ejecutar los casos planificados y que los defectos críticos estén resueltos son criterios de salida."
+        "explicacion": "Correcto. Es un resultado que puede exigirse antes de dar la actividad por completada. Los umbrales de cobertura y de defectos pendientes se fijan para ese nivel; no todos los niveles tienen los mismos criterios."
       },
       {
-        "texto": "Que haya un entorno de prueba disponible",
+        "texto": "Que haya un entorno de prueba listo para iniciar la ejecución",
         "correcta": false,
-        "explicacion": "No. Eso es un criterio de entrada."
+        "explicacion": "No. La disponibilidad del entorno al comienzo es un criterio de entrada."
       },
       {
-        "texto": "Que se disponga de los datos de prueba",
+        "texto": "Que los datos necesarios para iniciar la ejecución estén disponibles",
         "correcta": false,
-        "explicacion": "No. Es un criterio de entrada."
+        "explicacion": "No. La disponibilidad de los datos al comienzo es un criterio de entrada."
       }
     ],
     "objetivo": "FL-5.1.3"

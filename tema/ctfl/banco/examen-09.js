@@ -1122,7 +1122,7 @@
   },
   {
     "id": "ctfl-e09-q34",
-    "enunciado": "Un equipo define los criterios para iniciar la ejecución de un nivel de prueba. Según el apartado 5.1.3 del syllabus, ¿qué pareja recoge ejemplos típicos de criterios de entrada, sin que deban exigirse de forma idéntica en todos los contextos?",
+    "enunciado": "Un equipo exige que pasen las pruebas de humo antes de iniciar la ejecución de las pruebas de sistema. Para dar por completada esa ejecución, exige alcanzar la cobertura de requisitos acordada. ¿Cómo se clasifican esas dos condiciones respecto a la ejecución de las pruebas de sistema?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K2"
@@ -1131,24 +1131,24 @@
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "Que se hayan corregido todos los defectos hallados durante ese nivel y se haya archivado su informe final",
+        "texto": "Pasar las pruebas de humo es un criterio de salida; alcanzar la cobertura acordada es un criterio de entrada.",
         "correcta": false,
-        "explicacion": "No. Se trata de resultados posteriores de ese nivel, no de precondiciones típicas para iniciarlo."
+        "explicacion": "No. Invierte las dos condiciones: la primera se comprueba antes de empezar y la segunda determina si se ha alcanzado un objetivo de la ejecución."
       },
       {
-        "texto": "Que la base de prueba esté disponible y el entorno esté listo",
+        "texto": "Pasar las pruebas de humo es un criterio de entrada; alcanzar la cobertura acordada es un criterio de salida.",
         "correcta": true,
-        "explicacion": "Correcto. La disponibilidad de la base de prueba y de los recursos, como el entorno, son ejemplos típicos. Los criterios se adaptan al objetivo de cada nivel."
+        "explicacion": "Correcto. Superar la prueba de humo demuestra que se cumple la calidad inicial exigida. Lograr la cobertura acordada es el resultado que se exige para completar esta ejecución."
       },
       {
-        "texto": "Que se haya entregado el informe final de ese nivel y documentado sus lecciones aprendidas",
+        "texto": "Ambas son criterios de entrada porque se definieron antes de la ejecución.",
         "correcta": false,
-        "explicacion": "No. Son resultados de la compleción de ese nivel, no prerrequisitos para comenzar su ejecución."
+        "explicacion": "No. Cuándo se acuerda una condición no determina su función. En este caso la cobertura debe alcanzarse para completar la ejecución."
       },
       {
-        "texto": "Que hayan pasado todos los casos planificados para ese nivel y se haya alcanzado su cobertura objetivo",
+        "texto": "Ambas son criterios de salida porque se comprueban con resultados de pruebas.",
         "correcta": false,
-        "explicacion": "No. Son ejemplos de posibles condiciones de salida relativas al resultado de la actividad."
+        "explicacion": "No. El resultado de una prueba de humo previa puede ser una precondición para iniciar la ejecución de otra actividad."
       }
     ],
     "objetivo": "FL-5.1.3"

@@ -984,34 +984,34 @@
   },
   {
     "id": "ctfl-e07-q30",
-    "enunciado": "¿Cuál de las siguientes es una métrica de avance de la prueba?",
+    "enunciado": "Según el apartado 5.3.1 del syllabus, ¿qué indicador se clasifica como métrica de avance de la prueba aunque todavía no se haya ejecutado ningún caso?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.3.1, p. 68; FL-5.3.1 (K1).",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.3.1, p. 68; FL-5.3.1 (K1). Contrastado con CTFL v4.0.1, §5.3.1, p. 54.",
     "origen": "autorada",
     "varianteDe": "cual-de-las-siguientes-es-una-metrica-de-avance-de-la-prueba",
     "opciones": [
       {
-        "texto": "Tiempo medio entre fallos (MTBF)",
+        "texto": "Tiempo medio hasta el fallo del producto",
         "correcta": false,
-        "explicacion": "No. El MTBF es una métrica de calidad de producto (fiabilidad)."
+        "explicacion": "No. Es una métrica de calidad del producto, no de la preparación ni de la ejecución de las pruebas."
       },
       {
-        "texto": "Porcentaje de casos de prueba ejecutados respecto al total planificado",
+        "texto": "Avance en la preparación del entorno de prueba",
         "correcta": true,
-        "explicacion": "Correcto. El porcentaje de casos ejecutados es una métrica de avance de la prueba. Cobertura y defectos tienen categorías propias en §5.3.1."
+        "explicacion": "Correcto. El avance de la prueba también incluye los preparativos, como dejar listo el entorno, y no se limita a contar casos ejecutados."
       },
       {
-        "texto": "Número total de requisitos del sistema",
+        "texto": "Horas de personal dedicadas a las pruebas",
         "correcta": false,
-        "explicacion": "No. Es un dato del alcance, no de avance de la prueba."
+        "explicacion": "No. En esta clasificación, el esfuerzo invertido es una métrica de avance del proyecto."
       },
       {
-        "texto": "Coste total del desarrollo del software",
+        "texto": "Coste de las herramientas de prueba",
         "correcta": false,
-        "explicacion": "No. Es una métrica económica del proyecto, no de avance de la prueba."
+        "explicacion": "No. Es una métrica de coste, no de avance de la prueba."
       }
     ],
     "objetivo": "FL-5.3.1"

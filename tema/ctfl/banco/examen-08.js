@@ -1191,34 +1191,34 @@
   },
   {
     "id": "ctfl-e08-q36",
-    "enunciado": "¿Cuál de las siguientes es una métrica de defectos?",
+    "enunciado": "Tras aplicar las medidas de mitigación previstas, ¿cuál de estos indicadores pertenece a las métricas de riesgo del apartado 5.3.1 del syllabus?",
     "facetas": {
       "capitulo": "cap5",
       "nivel": "K1"
     },
-    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.3.1, p. 68; FL-5.3.1 (K1).",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §5.3.1, p. 68; FL-5.3.1 (K1). Contrastado con CTFL v4.0.1, §5.3.1, p. 54.",
     "origen": "autorada",
     "varianteDe": "cual-de-las-siguientes-es-una-metrica-de-defectos",
     "opciones": [
       {
-        "texto": "Número de casos de prueba ejecutados",
+        "texto": "Porcentaje de casos de sincronización ejecutados",
         "correcta": false,
-        "explicacion": "No. Es una métrica de avance de la prueba."
+        "explicacion": "No. Cuenta la ejecución de casos; es una métrica de avance de la prueba."
       },
       {
-        "texto": "Densidad de defectos (defectos por unidad de tamaño del producto)",
+        "texto": "Nivel de riesgo residual de los fallos de sincronización",
         "correcta": true,
-        "explicacion": "Correcto. La densidad de defectos, el total de defectos encontrados y los defectos pendientes son métricas de defectos."
+        "explicacion": "Correcto. Expresa el riesgo que persiste después de las medidas de mitigación; no es un recuento de casos ni de defectos."
       },
       {
-        "texto": "Tiempo de respuesta del sistema",
+        "texto": "Tiempo de respuesta del servicio de sincronización",
         "correcta": false,
-        "explicacion": "No. Es una métrica de calidad de producto (rendimiento)."
+        "explicacion": "No. Mide una característica de calidad del producto: el rendimiento."
       },
       {
-        "texto": "Horas de prueba invertidas",
+        "texto": "Número de defectos de sincronización sin corregir",
         "correcta": false,
-        "explicacion": "No. Las horas son una métrica de esfuerzo, no de defectos."
+        "explicacion": "No. Es una métrica de defectos. Puede informar la evaluación del riesgo, pero no expresa por sí sola el nivel de riesgo residual."
       }
     ],
     "objetivo": "FL-5.3.1"
