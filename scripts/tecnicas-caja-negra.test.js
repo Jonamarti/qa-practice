@@ -122,6 +122,28 @@ const rangos = [
     null
   ]
 ];
+const eachChoice = require('./fixtures/each-choice.json');
+
+function cubreCadaEleccion(f,texto,{minimum=true}={}) {
+  const combos=texto.split('; ').map(p=>{
+    const m=/^\((\d+), (normal|rápido)\)$/.exec(p);
+    assert.ok(m,'Pareja fuera del formato: '+p);
+    return [Number(m[1]),m[2]];
+  });
+  assert.equal(new Set(combos.map(c=>JSON.stringify(c))).size,combos.length,'Caso repetido');
+  const pages=new Set(),modes=new Set();
+  for(const [n,mode] of combos) {
+    const found=f.pages.flatMap(([min,max],i)=>n>=min&&n<=max?[i]:[]);
+    if(found.length!==1||!f.modes.includes(mode))return false;
+    pages.add(found[0]);
+    modes.add(mode);
+  }
+  // With independent inputs, a most-partitions variable needs one case
+  // per partition, and we can put the other representatives in those cases.
+  return pages.size===f.pages.length&&modes.size===f.modes.length&&
+    (!minimum||combos.length===Math.max(f.pages.length,f.modes.length));
+}
+
 const dir = path.join(__dirname,'..','tema','ctfl','banco');
 for (const archivo of fs.readdirSync(dir).filter(f => f.endsWith('.js')).sort()) require(path.join(dir,archivo));
 const preguntas = new Map(globalThis.PREGUNTAS.map(q => [q.id,q]));
@@ -130,6 +152,19 @@ rangos.forEach(([a,b,lo,hi],i) => {
   const p = [[lo ?? -Infinity,a-1],[a,b],[b+1,hi ?? Infinity]];
   for (const n of [20,21,22]) {
     const id = 'ctfl-e'+String(i+1).padStart(2,'0')+'-q'+n;
+    if(id===eachChoice.id) {
+      test(id+' cubre cada elección sin exigir todas las combinaciones',()=>{
+        const q=preguntas.get(id);
+        assert.equal(q.enunciado,eachChoice.stem);
+        assert.equal(q.facetas.nivel,'K3');
+        assert.equal(q.objetivo,'FL-4.2.1');
+        assert.match(q.fuente,/FL-4\.2\.1/);
+        const opts=q.opciones.map(o=>[o,cubreCadaEleccion(eachChoice,o.texto)]);
+        assert.equal(opts.filter(([,ok])=>ok).length,1);
+        for(const [o,ok] of opts)assert.equal(o.correcta,ok,o.texto);
+      });
+      continue;
+    }
     test(id+' tiene una única clave matemáticamente válida y mínima', () => {
       const q = preguntas.get(id);
       assert.ok(q);
@@ -143,4 +178,13 @@ rangos.forEach(([a,b,lo,hi],i) => {
       for (const x of opciones) assert.equal(Boolean(x.o.correcta),x.valida,x.o.texto);
     });
   }
+});
+
+test('Cada elección distingue un conjunto completo, uno mínimo y uno incompleto',()=>{
+  const completa='(4, normal); (4, rápido); (20, normal); (44, rápido)';
+  assert.equal(cubreCadaEleccion(eachChoice,completa,{minimum:false}),true);
+  assert.equal(cubreCadaEleccion(eachChoice,completa),false);
+  assert.equal(cubreCadaEleccion(eachChoice,'(4, normal); (20, rápido); (44, normal)'),true);
+  assert.equal(cubreCadaEleccion(eachChoice,'(4, normal); (20, normal); (44, normal)'),false);
+  assert.equal(cubreCadaEleccion(eachChoice,'(4, normal); (20, rápido); (61, normal)'),false);
 });

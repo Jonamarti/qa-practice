@@ -644,34 +644,34 @@
   },
   {
     "id": "ctfl-e05-q20",
-    "enunciado": "Un campo de puntuación recibe entradas enteras de 0 a 100 inclusive. El sistema distingue tres resultados: menor que 18, válido de 18 a 65 inclusive y mayor que 65. No recibe entradas fuera de 0 a 100. ¿Cuál es el conjunto mínimo que consigue el 100 % de cobertura con particiones de equivalencia?",
+    "enunciado": "Un servicio de impresión acepta dos campos independientes y todas sus combinaciones. Páginas: enteros de 1 a 60, con tres particiones de comportamiento: de 1 a 10, de 11 a 30 y de 31 a 60, siempre inclusive. Modo: normal o rápido, cada uno en su propia partición. Cada caso usa una pareja (páginas, modo). ¿Qué conjunto mínimo logra el 100 % de cobertura de cada elección (Each Choice), sin exigir todas las combinaciones?",
     "facetas": {
       "capitulo": "cap4",
       "nivel": "K3"
     },
-    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.1, p. 47; FL-4.2.1 (K3).",
+    "fuente": "Programa de estudio CTFL v4.0, traducción ES V01.01 (21-04-2023), §4.2.1, p. 47; FL-4.2.1 (K3). Contrastado con CTFL v4.0.1, §4.2.1, pp. 39–40.",
     "origen": "autorada",
-    "nota": "PE: 17, 41, 66; un representante por cada una de las tres particiones.",
+    "nota": "Cada elección cubre cada partición de cada campo, sin exigir el producto cartesiano.",
     "opciones": [
       {
-        "texto": "17, 41, 66",
+        "texto": "(4, normal); (20, rápido); (44, normal)",
         "correcta": true,
-        "explicacion": "Correcto. Las tres particiones están representadas por 17, 41 y 66, respectivamente. Basta un representante por partición; tres valores son necesarios y suficientes."
+        "explicacion": "Correcto. Las páginas cubren las tres particiones y aparecen ambos modos. Hacen falta al menos tres casos porque cada caso usa un solo valor de páginas."
       },
       {
-        "texto": "18, 65",
+        "texto": "(4, normal); (20, normal); (44, normal)",
         "correcta": false,
-        "explicacion": "Incorrecto. Ambos valores pertenecen a la partición válida; faltan las dos particiones inválidas."
+        "explicacion": "No. Hay un representante de cada partición de páginas, pero no se ha probado el modo rápido."
       },
       {
-        "texto": "0, 17, 18, 65, 66, 100",
+        "texto": "(4, normal); (4, rápido); (20, normal); (44, rápido)",
         "correcta": false,
-        "explicacion": "Incorrecto. Cubre las tres particiones, pero usa 6 valores; no es mínimo. Este conjunto corresponde al AVF-2 para el dominio indicado."
+        "explicacion": "No. Cubre cada partición, pero con cuatro casos no es un conjunto mínimo: bastan tres."
       },
       {
-        "texto": "17, 41",
+        "texto": "(4, normal); (7, rápido); (44, normal)",
         "correcta": false,
-        "explicacion": "Incorrecto. Cubre la partición inferior y la válida, pero no la partición superior."
+        "explicacion": "No. Se cubren ambos modos, pero 4 y 7 pertenecen a la misma partición y falta la de 11 a 30 páginas."
       }
     ],
     "objetivo": "FL-4.2.1"
