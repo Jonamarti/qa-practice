@@ -457,7 +457,7 @@
       {
         "texto": "La inspección debe ser dirigida por el autor.",
         "correcta": false,
-        "explicacion": "Incorrecto. No se prescribe y el autor no puede revisar ni ser escriba."
+        "explicacion": "Incorrecto. El requisito de que el autor dirija la sesión corresponde a la revisión guiada, no a la inspección."
       },
       {
         "texto": "Tienen idénticos requisitos documentales.",

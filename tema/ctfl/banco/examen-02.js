@@ -580,7 +580,7 @@
   },
   {
     "id": "ctfl-e02-q18",
-    "enunciado": "¿Qué restricción sobre el autor establece expresamente el syllabus para las inspecciones?",
+    "enunciado": "El equipo propone que la autora de un documento dirija la revisión guiada y actúe como escriba en una inspección posterior del mismo documento. ¿Qué asignaciones debe cambiar el equipo?",
     "facetas": {
       "capitulo": "cap3",
       "nivel": "K2"
@@ -589,27 +589,27 @@
     "origen": "autorada",
     "opciones": [
       {
-        "texto": "No puede actuar como revisor ni como escriba.",
+        "texto": "Solo la de escriba en la inspección.",
         "correcta": true,
-        "explicacion": "Correcto. La restricción incluye ambos roles."
+        "explicacion": "Correcto. La autora dirige la revisión guiada, pero en la inspección otra persona debe actuar como escriba."
       },
       {
-        "texto": "Debe ser el único revisor.",
+        "texto": "Solo la de quien dirige la revisión guiada.",
         "correcta": false,
-        "explicacion": "Incorrecto. El autor no puede revisar en una inspección."
+        "explicacion": "Incorrecto. Dirigir la revisión guiada corresponde a la autora. Lo que debe cambiar es quién actúa como escriba en la inspección."
       },
       {
-        "texto": "Puede actuar como escriba si no revisa.",
+        "texto": "Ambas asignaciones.",
         "correcta": false,
-        "explicacion": "Incorrecto. El papel de escriba también está excluido."
+        "explicacion": "Incorrecto. La propuesta ya cumple la regla de la revisión guiada, que dirige la autora."
       },
       {
-        "texto": "No puede corregir el producto tras la inspección.",
+        "texto": "Ninguna de las dos asignaciones.",
         "correcta": false,
-        "explicacion": "Incorrecto. Crear y corregir el producto corresponde al autor."
+        "explicacion": "Incorrecto. En la inspección, la autora del documento no puede actuar como escriba."
       }
     ],
-    "nota": "La restricción incluye ambos roles.",
+    "nota": "La autora dirige la revisión guiada, pero no puede actuar como escriba en la inspección.",
     "objetivo": "FL-3.2.4"
   },
   {

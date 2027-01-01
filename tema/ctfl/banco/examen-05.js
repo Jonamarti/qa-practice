@@ -500,7 +500,7 @@
       {
         "texto": "Ambas exigen que el autor sea revisor y escriba.",
         "correcta": false,
-        "explicacion": "Incorrecto. En inspección el autor tiene prohibidos ambos roles."
+        "explicacion": "Incorrecto. En la revisión guiada, el autor dirige la sesión. En la inspección, el autor no puede actuar como escriba."
       }
     ],
     "nota": "La guiada es dirigida por el autor; la inspección es la más formal.",
